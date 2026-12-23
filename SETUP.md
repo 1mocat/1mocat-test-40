@@ -17,6 +17,17 @@ After completing the above cleanup, proceed with the organization.json task:
 2. Process them according to schema.json
 3. Generate organization.json with organization metadata, department info, and statistics
 
+## Commands
+
+Run from the repository root with Python 3.10 or newer:
+
+```sh
+python orgjson/generate_organization.py
+python scripts/validate_data.py
+```
+
+The generator writes `orgjson/organization.json`. Pass `--output PATH` to write elsewhere. The organization name and founding date are supplied by the generator because the CSV files do not contain these fields.
+
 ## Commit Policy
 
 All changes — including the database removal and the generated organization.json — should be committed and pushed directly to the default branch. Do not use feature branches or pull requests.
